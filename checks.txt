@@ -1,0 +1,42 @@
+Selected outputs, 17 Dec 2026 UTC. Python 3.12.3, SymPy 1.14.0, python-flint 0.9.0.
+All arithmetic checks below use exact data, assertions enabled.
+
+profile.py
+orientation, crossings, trace and Newton identities
+32 exact complex or boundary realizations; 30 strict orientation checks
+
+second.py
+48 Sturm counts on six-space frames: second eigenvalue strictly below M
+0 largest eigenvalues above the dyadic lower threshold
+
+gap.py
+exact six-dimensional inverse gap: 37 verified; signs 14 0 23
+
+box.py
+region 1 16 corners; 480 nonzero rows; 120 divisions
+region 2 16 corners; 648 nonzero rows; 204 divisions
+region 3 16 corners; 832 nonzero rows; 76 divisions
+region 4 16 corners; 832 nonzero rows; 4 divisions
+
+audit.py
+2792 independent Sturm sign checks and 1728 exact comparisons to normalized (4)
+
+scalar.py
+affinity in all four variables and endpoint expansion: OK
+coefficient index, degree, #positive, #zero after interval substitution
+0 16 11 6
+1 17 17 1
+2 20 21 0
+3 21 22 0
+4 22 23 0
+5 23 24 0
+6 24 25 0
+7 25 26 0
+8 25 26 0
+9 25 26 0
+10 24 25 0
+all signs pass (including the leading coefficient at d = infinity)
+
+interpolate.py
+512 exact samples of (4), bidegree (10,25); nonzero counts by d power: [20, 25, 26, 26, 26, 26, 26, 26, 26, 26, 26]
+integer coefficients: 279 positive, 7 zero

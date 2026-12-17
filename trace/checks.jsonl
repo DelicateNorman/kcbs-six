@@ -1,0 +1,10 @@
+{"minute_utc":"2026-12-17T23:33Z","check":"scalar.py","excerpt":"affinity in all four variables and endpoint expansion: OK"}
+{"minute_utc":"2026-12-17T23:33Z","check":"interpolate.py","excerpt":"integer coefficients: 279 positive, 7 zero"}
+{"minute_utc":"2026-12-17T23:34Z","check":"gap.py","excerpt":"exact six-dimensional inverse gap: 37 verified; signs 14 0 23"}
+{"minute_utc":"2026-12-17T23:35Z","check":"second.py (before rational conversion)","excerpt":"sign variation counting not supported over QQ_I"}
+{"minute_utc":"2026-12-17T23:36Z","check":"second.py","excerpt":"48 Sturm counts on six-space frames: second eigenvalue strictly below M"}
+{"minute_utc":"2026-12-17T23:39Z","check":"first low-spectrum expansion (discarded)","excerpt":"Counter({0: 2764, 1: 28}) 0"}
+{"minute_utc":"2026-12-17T23:40Z","check":"audit.py (before clearing correction)","excerpt":"AssertionError"}
+{"minute_utc":"2026-12-17T23:41Z","check":"box.py","excerpt":"region 2 16 corners; 648 nonzero rows; 204 divisions"}
+{"minute_utc":"2026-12-17T23:41Z","check":"audit.py","excerpt":"2792 independent Sturm sign checks and 1728 exact comparisons to normalized (4)"}
+{"minute_utc":"2026-12-17T23:44Z","check":"profile.py","excerpt":"32 exact complex or boundary realizations; 30 strict orientation checks"}
